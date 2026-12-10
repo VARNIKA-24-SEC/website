@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spice Garden - Administration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍽️ Spice Garden</h1>
+    <p>Administration Dashboard</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="admin.html">Administration</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h2>Admin Dashboard</h2>
+    <p>Welcome to Spice Garden Administration!</p>
+
+    <div class="food-container">
+
+        <div class="food">
+            <h3>Total Food Items</h3>
+            <h2 id="foodCount">10</h2>
+        </div>
+
+        <div class="food">
+            <h3>Total Orders</h3>
+            <h2>25</h2>
+        </div>
+
+        <div class="food">
+            <h3>Customers</h3>
+            <h2>40</h2>
+        </div>
+
+    </div>
+</section>
+
+<section class="admin-form">
+    <h2>Add New Food Item</h2>
+
+    <form id="foodForm">
+
+        <input type="text" id="foodName"
+            placeholder="Enter Food Name" required>
+
+        <input type="number" id="foodPrice"
+            placeholder="Enter Food Price" required min="1">
+
+        <button type="submit" class="btn">
+            Add Food Item
+        </button>
+
+    </form>
+
+    <h2>Food Management</h2>
+
+    <ul id="foodList">
+        <li>Paneer Butter Masala - ₹180</li>
+        <li>Paneer Pizza - ₹250</li>
+        <li>Chicken Burger - ₹120</li>
+        <li>Idli with Coconut Chutney - ₹90</li>
+        <li>Veg Samosa - ₹40</li>
+        <li>Chocolate Ice Cream - ₹80</li>
+        <li>Paneer Roast - ₹50</li>
+        <li>Butter Chicken - ₹220</li>
+        <li>Cheese Pizza - ₹160</li>
+        <li>Caramelised Vanilla Ice Cream - ₹70</li>
+    </ul>
+
+</section>
+
+<footer>
+    <p>© 2026 Spice Garden Restaurant. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
